@@ -1,10 +1,6 @@
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0f2027,50:203a43,100:2c5364&height=200&section=header&text=Francesco%20Francavilla&fontSize=44&fontColor=00e5ff&animation=fadeIn&fontAlignY=38&desc=AmPeRE581%20%7C%20Cybersecurity%20%26%20Software%20Development&descSize=16&descAlignY=58" alt="header" />
-
-<a href="https://git.io/typing-svg">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=20&pause=1000&color=00E5FF&center=true&vCenter=true&width=620&lines=Electronic+Engineer+%7C+Self-taught+Security+Enthusiast;Building+tools+%E2%80%A2+Breaking+things+(legally)+%F0%9F%94%90;Road+to+eJPT+%E2%86%92+OSCP;Aerospace+is+the+long-term+dream+%E2%9C%88%EF%B8%8F" alt="Typing SVG" />
-</a>
+<img src="assets/banner.svg" alt="Francesco Francavilla - Electronic Engineer | Self-taught Security Enthusiast" width="100%" />
 
 <br/>
 
@@ -19,7 +15,7 @@
 
 ## 👋 About me
 
-Hey, I'm **Francesco** — an electronic engineering graduate from Italy, and a self-taught developer and cybersecurity enthusiast. This profile is where I publish my **programming projects** and **cybersecurity tools**, and document what I learn along the way.
+Hey, I'm **Francesco**, an electronic engineering graduate from Italy, and a self-taught developer and cybersecurity enthusiast. This profile is where I publish my **programming projects** and **cybersecurity tools**, and document what I learn along the way.
 
 ```js
 // A bit more about myself:
@@ -37,7 +33,6 @@ const francesco = {
   },
   currentlyLearning: ["Pentesting methodology", "Networking", "Linux internals", "Rust"],
   goal: "eJPT → OSCP → authorized pentesting",
-  funFact: "I like building my own tools instead of just using someone else's."
 };
 ```
 
@@ -48,15 +43,15 @@ const francesco = {
 | Goal | Status |
 |------|--------|
 | 🧱 Solid foundations (networking, Linux, Python) | 🟡 In progress |
-| 🛡️ **eJPT** — junior penetration tester | 🔜 Next |
-| 🔥 **OSCP** — offensive security professional | 🎯 Target |
+| 🛡️ **eJPT**: junior penetration tester | 🔜 Next |
+| 🔥 **OSCP**: offensive security professional | 🎯 Target |
 | ✈️ Aerospace / aeronautical engineering | 🌙 Long-term goal |
 
 ---
 
 ## 🚀 Projects
 
-> Work in progress — repos will be published here as they mature.
+> Work in progress. Repos will be published here as they mature.
 
 | Project | Description | Stack |
 |---------|-------------|-------|
@@ -103,27 +98,20 @@ const francesco = {
 
 ---
 
-## 📈 GitHub stats
+## 📈 Activity
 
 <div align="center">
 
-<img height="170" src="https://github-readme-stats.vercel.app/api?username=AmPeRE581&show_icons=true&theme=tokyonight&hide_border=true&bg_color=0d1117" alt="stats" />
-<img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=AmPeRE581&layout=compact&theme=tokyonight&hide_border=true&bg_color=0d1117" alt="top languages" />
-
-<img src="https://streak-stats.demolab.com?user=AmPeRE581&theme=tokyonight&hide_border=true&background=0d1117" alt="streak" />
+<img src="https://streak-stats.demolab.com?user=AmPeRE581&theme=tokyonight&hide_border=true&background=0d1117" alt="GitHub streak" />
 
 </div>
 
 ---
 
-## 📫 Let's connect
-
 <div align="center">
 
 [![GitHub](https://img.shields.io/badge/GitHub-AmPeRE581-181717?style=for-the-badge&logo=github)](https://github.com/AmPeRE581)
 
-*"Still learning dev in Italy!! :)"*
-
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:2c5364,50:203a43,100:0f2027&height=100&section=footer" alt="footer" />
+*Still learning dev in Italy!! :)*
 
 </div>
